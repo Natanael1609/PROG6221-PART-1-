@@ -1,0 +1,14 @@
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\bin\Debug\net8.0\CyberSecBot.exe
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\bin\Debug\net8.0\CyberSecBot.deps.json
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\bin\Debug\net8.0\CyberSecBot.runtimeconfig.json
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\bin\Debug\net8.0\CyberSecBot.dll
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\bin\Debug\net8.0\CyberSecBot.pdb
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\obj\Debug\net8.0\CyberSecBot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\obj\Debug\net8.0\CyberSecBot.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\obj\Debug\net8.0\CyberSecBot.AssemblyInfo.cs
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\obj\Debug\net8.0\CyberSecBot.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\obj\Debug\net8.0\CyberSecBot.dll
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\obj\Debug\net8.0\refint\CyberSecBot.dll
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\obj\Debug\net8.0\CyberSecBot.pdb
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\obj\Debug\net8.0\CyberSecBot.genruntimeconfig.cache
+C:\Users\Student\Desktop\CyberSecBot\CyberSecBot\obj\Debug\net8.0\ref\CyberSecBot.dll
